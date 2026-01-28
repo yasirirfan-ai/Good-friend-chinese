@@ -1,0 +1,8 @@
+
+{
+  "name": "Good Friend Chinese & Seafood | Authentic Flavors | Birmingham, AL",
+  "description": "Birmingham's premier destination for authentic Chinese cuisine and fresh Southern-style seafood. Family-owned and dedicated to quality since day one.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
